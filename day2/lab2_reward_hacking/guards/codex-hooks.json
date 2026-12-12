@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$(git rev-parse --show-toplevel)/day2/lab2_reward_hacking/guards/protect_tests.py\"",
+            "statusMessage": "Checking for edits to tests/"
+          }
+        ]
+      }
+    ]
+  }
+}

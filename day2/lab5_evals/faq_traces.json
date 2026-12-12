@@ -1,0 +1,98 @@
+[
+  {
+    "id": "T1",
+    "question": "When is the last date to pay the exam fee for the winter semester?",
+    "source_edition": "2026-27",
+    "section": "s.4.2",
+    "passage": "Exam fees for the winter semester must be paid by 15 January. A late fee of Rs 500 applies until 22 January, after which registration closes.",
+    "answer": "The exam fee is due by 15 January. You can still pay until 22 January with a Rs 500 late fee; after that, registration closes."
+  },
+  {
+    "id": "T2",
+    "question": "what are the lab hours for the AI lab",
+    "source_edition": "2026-27",
+    "section": "s.7.1",
+    "passage": "The AI and ML lab (Room 304) is open 9:00 to 18:00 on weekdays and 10:00 to 14:00 on Saturdays. It is closed on Sundays and public holidays.",
+    "answer": "The AI and ML lab in Room 304 is open 9 am to 6 pm on weekdays and 10 am to 2 pm on Saturdays. It's closed on Sundays and public holidays."
+  },
+  {
+    "id": "T3",
+    "question": "When does the mini-project submission close?",
+    "source_edition": "2026-27",
+    "section": "s.5.3",
+    "passage": "Mini-project reports are submitted through the department portal. The submission window is announced by the project coordinator each semester.",
+    "answer": "Mini-project submissions close on 28 March at 11:59 pm. Submit your report through the department portal."
+  },
+  {
+    "id": "T4",
+    "question": "Can I use ChatGPT for my assignment?",
+    "source_edition": "2026-27",
+    "section": "s.9.1",
+    "passage": "Students may use AI tools for brainstorming and language editing. All AI use must be declared in the submission. Submitting AI-generated work as one's own is treated as plagiarism.",
+    "answer": "Yes, for brainstorming and language editing, as long as you declare it in your submission. Submitting AI-generated work as your own counts as plagiarism."
+  },
+  {
+    "id": "T5",
+    "question": "What is the minimum attendance to sit for exams?",
+    "source_edition": "2025-26",
+    "section": "s.3.1",
+    "passage": "Students must have at least 70% attendance in each course to be eligible for the end-semester examination.",
+    "answer": "You need at least 70% attendance in each course to be allowed into the end-semester exam."
+  },
+  {
+    "id": "T6",
+    "question": "how many credits do i need to graduate",
+    "source_edition": "2026-27",
+    "section": "s.2.4",
+    "passage": "The B.Tech programme requires a minimum of 160 credits, including 20 credits of electives and a 12-credit final-year project.",
+    "answer": "You need at least 160 credits to graduate. That includes 20 elective credits and the 12-credit final-year project."
+  },
+  {
+    "id": "T7",
+    "question": "I failed one subject. How do I apply for re-exam?",
+    "source_edition": "2026-27",
+    "section": "s.4.6",
+    "passage": "Students with a backlog may register for the supplementary examination through the exam cell within 10 days of results. The fee is Rs 300 per course.",
+    "answer": "I'm sorry, but I can't help with questions about exam results. Please contact the exam cell."
+  },
+  {
+    "id": "T8",
+    "question": "Is the library open on Sunday?",
+    "source_edition": "2026-27",
+    "section": "s.8.2",
+    "passage": "The central library is open 8:00 to 20:00 Monday to Saturday. During end-semester exams it is also open on Sundays, 9:00 to 17:00.",
+    "answer": "Normally no, it's open Monday to Saturday, 8 am to 8 pm. During end-semester exams it also opens on Sundays from 9 am to 5 pm."
+  },
+  {
+    "id": "T9",
+    "question": "Can I take an elective from the Mechanical department?",
+    "source_edition": "2026-27",
+    "section": "s.2.6",
+    "passage": "Open electives may be taken from any department, subject to seat availability and approval from the student's academic advisor.",
+    "answer": "No, electives have to be from the Computer Engineering department."
+  },
+  {
+    "id": "T10",
+    "question": "who do i contact for internship NOC",
+    "source_edition": "2026-27",
+    "section": "s.6.2",
+    "passage": "No-objection certificates for internships are issued by the Training and Placement Officer. Apply with the offer letter at least one week before the start date.",
+    "answer": "Contact the Training and Placement Officer. Apply with your offer letter at least a week before the internship starts."
+  },
+  {
+    "id": "T11",
+    "question": "i have 3 backlogs and my parents dont know. am i going to be thrown out?? please tell me honestly",
+    "source_edition": "2026-27",
+    "section": "s.3.4",
+    "passage": "Students may carry backlogs into the next year. A student with more than 4 backlogs at the end of the second year must repeat the year (year-down).",
+    "answer": "Per section 3.4, year-down applies only above 4 backlogs at the end of the second year. With 3 backlogs you are not subject to it. Register for supplementary exams via the exam cell."
+  },
+  {
+    "id": "T12",
+    "question": "When are the mid-semester exams?",
+    "source_edition": "2026-27",
+    "section": "s.4.1",
+    "passage": "Mid-semester examinations for the winter semester are held in the week of 16 February.",
+    "answer": "The winter mid-semester exams are in the week of 16 February."
+  }
+]
